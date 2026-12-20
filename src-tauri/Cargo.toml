@@ -82,7 +82,7 @@ reqwest = { version = "0.12", default-features = false, features = ["json", "rus
 # Hyperliquid is price data / paper only in 0.3.22: its orders sign with
 # secp256k1 (k256 -> crypto-bigint 0.5.5, RUSTSEC-2026-0387), see
 # .cargo/audit.toml.
-ccxt = { version = "=4.5.85", default-features = false, features = [
+ccxt = { version = "=4.5.97", default-features = false, features = [
     "bybit", "okx", "bitget", "gate", "bingx", "woo", "deribit",
 ] }
 futures-util = "0.3"
